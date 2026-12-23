@@ -1,9 +1,9 @@
 ![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/banner-navy.svg)
 
 <p align="center">
-<a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download-navy.svg" height="44" alt="Download the skill"></a>&nbsp;
-<a href="#see-it-block-a-release"><img src="assets/button-demo-navy.svg" height="44" alt="Try the demo"></a>&nbsp;
-<a href="#install"><img src="assets/button-install-navy.svg" height="44" alt="Install guide"></a>
+<a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download-navy.svg" height="39" alt="Download the skill"></a>&nbsp;
+<a href="#see-it-block-a-release"><img src="assets/button-demo-navy.svg" height="39" alt="Try the demo"></a>&nbsp;
+<a href="#install"><img src="assets/button-install-navy.svg" height="39" alt="Install guide"></a>
 </p>
 
 MJ FDE reviews the evidence behind an AI release and tells you whether it meets the criteria your team agreed. It lists every open item with its owner, runs offline and needs only Python 3.10 or later.
