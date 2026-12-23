@@ -1,24 +1,24 @@
-![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/banner.svg)
+![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/banner-navy.svg)
 
 <p align="center">
-<a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download.svg" height="44" alt="Download the skill"></a>&nbsp;
-<a href="#see-it-block-a-release"><img src="assets/button-demo.svg" height="44" alt="Try the demo"></a>&nbsp;
-<a href="#install"><img src="assets/button-install.svg" height="44" alt="Install guide"></a>
+<a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download-navy.svg" height="44" alt="Download the skill"></a>&nbsp;
+<a href="#see-it-block-a-release"><img src="assets/button-demo-navy.svg" height="44" alt="Try the demo"></a>&nbsp;
+<a href="#install"><img src="assets/button-install-navy.svg" height="44" alt="Install guide"></a>
 </p>
 
 MJ FDE reviews the evidence behind an AI release and tells you whether it meets the criteria your team agreed. It lists every open item with its owner, runs offline and needs only Python 3.10 or later.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider-navy.svg" width="100%" alt=""></p>
 
 ## Three possible decisions
 
-![Scoped pass: every selected check passed with valid evidence. Incomplete: evidence or an approved exclusion is missing. Blocked: at least one check failed, so fix it and measure again.](assets/outcomes.svg)
+![Scoped pass: every selected check passed with valid evidence. Incomplete: evidence or an approved exclusion is missing. Blocked: at least one check failed, so fix it and measure again.](assets/outcomes-navy.svg)
 
 Every decision states its coverage, such as "Scoped pass, 11 of 100 controls reviewed". It never authorizes a deployment. That decision stays with your team.
 
 ## How a review works
 
-![Five steps. Draft: name owners and targets. Exclude: approve what is left out. Lock: freeze it before measuring. Measure: collect fresh evidence. Decide: pass, fix or prove.](assets/journey.svg)
+![Five steps. Draft: name owners and targets. Exclude: approve what is left out. Lock: freeze it before measuring. Measure: collect fresh evidence. Decide: pass, fix or prove.](assets/journey-navy.svg)
 
 Your assistant can guide you through every step. To run it yourself, open the commands below.
 
@@ -43,7 +43,7 @@ Exit codes are 0 for a scoped pass, 1 for blocked, 2 for incomplete, and 3 for i
 
 </details>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider-navy.svg" width="100%" alt=""></p>
 
 ## What protects the decision
 
@@ -67,7 +67,7 @@ Of the 100 controls, six compare a measurement with your target, three evaluate 
 
 ## See it block a release
 
-![The retail demo. Response time is 310 ms against a 250 ms limit and fails. Error rate is 1% against 2% and passes. Cost per success is 4 rupees against 5 and passes. The release is blocked.](assets/demo.svg)
+![The retail demo. Response time is 310 ms against a 250 ms limit and fails. Error rate is 1% against 2% and passes. Cost per success is 4 rupees against 5 and passes. The release is blocked.](assets/demo-navy.svg)
 
 A team is about to launch a checkout update. The error rate and cost look good, but customers may wait too long. With the skill installed, ask:
 
@@ -75,7 +75,7 @@ A team is about to launch a checkout update. The error rate and cost look good, 
 
 Or run `python scripts/assure.py retail --out retail-01` and open `retail-01/demo/report.html`. **Blocked** is the correct result, because response time (control 13.02) is 60 ms over its limit. All demo data is synthetic.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider-navy.svg" width="100%" alt=""></p>
 
 ## Install
 
@@ -143,11 +143,11 @@ Expect both self-tests to exit 0. The retail demo should report Blocked, with 2 
 - Locks made before this version must be made again, and metric evidence needs an exact time with its time zone.
 - `run.py audit` is now an advisory checklist and never clears a release.
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+<p align="center"><img src="assets/divider-navy.svg" width="100%" alt=""></p>
 
 ## The 100 controls
 
-![100 checks across 17 areas, from customer discovery to operational handover.](assets/controls.svg)
+![100 checks across 17 areas, from customer discovery to operational handover.](assets/controls-navy.svg)
 
 Open an area to see its checks and an example of each. The IDs match your reports. If a payment was posted twice, for example, start with **08.03** for duplicate requests, then **08.05** for reconciliation.
 
