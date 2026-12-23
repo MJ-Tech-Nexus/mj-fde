@@ -432,6 +432,10 @@ python scripts/industries.py --out sectors-01
 
 Every workflow runs the same 12 conditions on synthetic records, which gives 2,400 checks in total. They test the decision logic, not a real system or a sector's regulations.
 
----
+## License
 
-Created by **Manikandan J, PowerofMJ**. Released under the [MIT License](LICENSE).
+<a href="LICENSE"><img src="assets/license-navy.svg" width="100%" alt="MIT License. You may use, change, share and sell it. Keep the copyright and license notice in every copy. Provided as is, without warranty. Copyright 2026 Manikandan J, PowerofMJ."></a>
+
+This is a summary. The [full license text](LICENSE) is what applies.
+
+<p align="center">Created by <strong>Manikandan J, PowerofMJ</strong></p>
