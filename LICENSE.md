@@ -1,4 +1,6 @@
-MIT License
+![](assets/license-navy.svg)
+
+# MIT License
 
 Copyright (c) 2026 Manikandan J | PowerofMJ
 
