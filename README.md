@@ -1,4 +1,4 @@
-![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/masthead.svg)
+![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/banner.svg)
 
 <p align="center">
 <a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download.svg" height="50" alt="Download the skill"></a>&nbsp;
@@ -12,7 +12,7 @@ MJ FDE reviews the evidence behind an AI release and tells you whether it meets 
 
 ## Three possible decisions
 
-![Scoped pass: every selected check passed with valid evidence. Incomplete: evidence or an approved exclusion is missing. Blocked: at least one check failed, so fix it and measure again.](assets/decisions.svg)
+![Scoped pass: every selected check passed with valid evidence. Incomplete: evidence or an approved exclusion is missing. Blocked: at least one check failed, so fix it and measure again.](assets/outcomes.svg)
 
 Every decision states its coverage, such as "Scoped pass, 11 of 100 controls reviewed". It never authorizes a deployment. That decision stays with your team.
 
