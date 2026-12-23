@@ -1,4 +1,4 @@
-![](assets/license-navy.svg)
+<img src="assets/license-navy.svg" width="100%" alt="">
 
 # MIT License
 
