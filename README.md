@@ -434,8 +434,8 @@ Every workflow runs the same 12 conditions on synthetic records, which gives 2,4
 
 ## License
 
-<a href="LICENSE"><img src="assets/license-navy.svg" width="100%" alt="MIT License. You may use, change, share and sell it. Keep the copyright and license notice in every copy. Provided as is, without warranty. Copyright 2026 Manikandan J, PowerofMJ."></a>
+<a href="LICENSE.md"><img src="mit.svg" width="100%" alt="MIT License. You may use, change, share and sell it. Keep the copyright and license notice in every copy. Provided as is, without warranty. Copyright 2026 Manikandan J, PowerofMJ."></a>
 
-This is a summary. The [full license text](LICENSE) is what applies.
+This is a summary. The [full license text](LICENSE.md) is what applies.
 
 <p align="center">Created by <strong>Manikandan J, PowerofMJ</strong></p>
