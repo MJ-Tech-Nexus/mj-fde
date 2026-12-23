@@ -1,8 +1,14 @@
 ![MJ FDE, Forward Deployed Engineering. Know what is ready to ship, what failed and what still needs proof. 100 controls.](assets/masthead.svg)
 
-MJ FDE reviews the evidence behind an AI release and tells you whether it meets the criteria your team agreed. It checks up to **100 controls across 17 areas**, from customer discovery to operational handover, and lists every open item with its owner. It runs offline and needs only Python 3.10 or later.
+<p align="center">
+<a href="https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip"><img src="assets/button-download.svg" height="50" alt="Download the skill"></a>&nbsp;
+<a href="#see-it-block-a-release"><img src="assets/button-demo.svg" height="50" alt="Try the demo"></a>&nbsp;
+<a href="#install"><img src="assets/button-install.svg" height="50" alt="Install guide"></a>
+</p>
 
-**[Install](#install)** &nbsp;|&nbsp; **[Download the skill](https://github.com/MJ-Tech-Nexus/mj-fde/raw/refs/heads/main/dist/mj-fde.zip)** &nbsp;|&nbsp; **[Try the demo](#try-the-demo)** &nbsp;|&nbsp; **[Browse the controls](#the-100-controls)**
+MJ FDE reviews the evidence behind an AI release and tells you whether it meets the criteria your team agreed. It lists every open item with its owner, runs offline and needs only Python 3.10 or later.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Three possible decisions
 
@@ -12,11 +18,12 @@ Every decision states its coverage, such as "Scoped pass, 11 of 100 controls rev
 
 ## How a review works
 
-1. **Draft.** Create a policy that covers all 100 controls, then name the owners and set the targets.
-2. **Exclude.** For anything out of scope, record a reason, an owner, a separate approver and an expiry date.
-3. **Lock.** Record who approved the policy before anyone measures.
-4. **Measure.** Collect the evidence and have someone other than the owner review it.
-5. **Decide.** Run the audit and work through the open items.
+![Five steps. Draft: name owners and targets. Exclude: approve what is left out. Lock: freeze it before measuring. Measure: collect fresh evidence. Decide: pass, fix or prove.](assets/journey.svg)
+
+Your assistant can guide you through every step. To run it yourself, open the commands below.
+
+<details>
+<summary><strong>Commands, report files and exit codes</strong></summary>
 
 ```sh
 python scripts/assure.py full --out draft-01
@@ -33,6 +40,10 @@ Complete `policy.json` before the second command and `evidence.json` before the 
 | `report.json` | Keep the full record, including the policy fingerprint |
 
 Exit codes are 0 for a scoped pass, 1 for blocked, 2 for incomplete, and 3 for invalid input or an output error. Work in a private folder and keep customer records out of public version control.
+
+</details>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## What protects the decision
 
@@ -54,25 +65,17 @@ Exit codes are 0 for a scoped pass, 1 for blocked, 2 for incomplete, and 3 for i
 
 Of the 100 controls, six compare a measurement with your target, three evaluate submitted test results and one calculates net benefit. For the other 90, a reviewer records whether the evidence meets the requirement.
 
-## Try the demo
+## See it block a release
 
-A team is about to launch a checkout update. The error rate and cost look good, but customers may wait too long.
+![The retail demo. Response time is 310 ms against a 250 ms limit and fails. Error rate is 1% against 2% and passes. Cost per success is 4 rupees against 5 and passes. The release is blocked.](assets/demo.svg)
 
-```sh
-python scripts/assure.py retail --out retail-01
-```
-
-| Control | Measured | Target | Result |
-|:--|--:|--:|:--|
-| 13.02 Response time at p95 | 310 ms | 250 ms or less | **Fail** |
-| 13.03 Error rate | 1% | 2% or less | Pass |
-| 14.02 Cost per success | ₹4 | ₹5 or less | Pass |
-
-Open `retail-01/demo/report.html`. **Blocked** is the correct result, because the response time is 60 ms over the limit. The other 97 controls are recorded as approved exclusions. All demo data is synthetic.
-
-In Codex or another assistant with the skill installed, ask:
+A team is about to launch a checkout update. The error rate and cost look good, but customers may wait too long. With the skill installed, ask:
 
 > $mj-fde Run the retail simulation. Show the failed control, its owner and the evidence required for a retest.
+
+Or run `python scripts/assure.py retail --out retail-01` and open `retail-01/demo/report.html`. **Blocked** is the correct result, because response time (control 13.02) is 60 ms over its limit. All demo data is synthetic.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Install
 
@@ -140,7 +143,11 @@ Expect both self-tests to exit 0. The retail demo should report Blocked, with 2 
 - Locks made before this version must be made again, and metric evidence needs an exact time with its time zone.
 - `run.py audit` is now an advisory checklist and never clears a release.
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 ## The 100 controls
+
+![100 checks across 17 areas, from customer discovery to operational handover.](assets/controls.svg)
 
 Open an area to see its checks and an example of each. The IDs match your reports. If a payment was posted twice, for example, start with **08.03** for duplicate requests, then **08.05** for reconciliation.
 
