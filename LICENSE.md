@@ -1,3 +1,5 @@
+# MIT License
+
 ![](mit.svg)
 
 Copyright (c) 2026 Manikandan J | PowerofMJ
